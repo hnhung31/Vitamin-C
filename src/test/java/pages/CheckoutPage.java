@@ -41,6 +41,7 @@ public class CheckoutPage {
             return d.findElement(txt_zipcode).getAttribute("value").equals(zipCode);
         });
     }
+    
     public CheckoutStep2Page clickContinue(){
         wait.until(ExpectedConditions.elementToBeClickable(btn_continue));
         JavascriptExecutor js = (JavascriptExecutor) driver;

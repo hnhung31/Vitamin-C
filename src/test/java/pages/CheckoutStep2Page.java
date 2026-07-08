@@ -17,7 +17,9 @@ public class CheckoutStep2Page {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+
     private By btn_finish = By.id("finish");
+    
     public CheckoutCompletePage clickFinish(){
         wait.until(ExpectedConditions.elementToBeClickable(btn_finish));
         JavascriptExecutor js = (JavascriptExecutor) driver;

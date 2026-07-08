@@ -18,6 +18,7 @@ public class HomePage {
         this.driver = driver;
         this.wait = new WebDriverWait(driver, Duration.ofSeconds(10));
     }
+    
     private By card_Product = By.cssSelector("div[class='inventory_item']");
     private By href_firstProduct = By.id("item_4_title_link");
     public int countProduct(){
