@@ -29,14 +29,12 @@ public class CheckoutPage {
             return d.findElement(txt_firstname).getAttribute("value").equals(firstname);
         });
 
-        // Tương tự cho lastname
         wait.until(d -> {
             d.findElement(txt_lastname).clear();
             d.findElement(txt_lastname).sendKeys(lastname);
             return d.findElement(txt_lastname).getAttribute("value").equals(lastname);
         });
 
-        // Tương tự cho zipcode
         wait.until(d -> {
             d.findElement(txt_zipcode).clear();
             d.findElement(txt_zipcode).sendKeys(zipCode);
