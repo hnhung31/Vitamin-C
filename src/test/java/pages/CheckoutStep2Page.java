@@ -10,6 +10,8 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import java.time.Duration;
 
 public class CheckoutStep2Page {
+
+    
     private WebDriver driver;
     private WebDriverWait wait;
 
